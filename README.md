@@ -64,4 +64,3 @@ This is an academic project report documenting measurement, acoustic analysis, r
 **Author:** Kacper Telesz  
 **Course:** Architectural Acoustics  
 **Institution:** AGH University of Krakow  
-**Project date:** 5 July 2023
